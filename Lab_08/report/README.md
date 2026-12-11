@@ -1,0 +1,5 @@
+# Звіт з лабораторної роботи №8 (Варіант 7)
+
+У цій директорії міститься оформлений звіт з лабораторної роботи №8 у форматі Microsoft Word:
+- `Lab_08_Report.docx` — повний звіт з титульною сторінкою, метою роботи, постановкою задачі Варіанта 7 («Система оцінювання студентів»), багатошаровою архітектурою проєкту, списком REST endpoints, таблицею HTTP-методів, прикладами path і query параметрів, Pydantic-схемами та правилами валідації, кодом FastAPI застосунку (`GET`, `POST`, `PATCH`, `DELETE`), прикладами JSON-запитів і відповідей, асинхронним клієнтом `HTTPX` (`async/await`, `asyncio.Task`, `asyncio.gather`, `asyncio.Semaphore`, `timeout`, `retry` з `exponential backoff`), результатами API-тестів `pytest -v`, скріншотами `Swagger UI` та виконання endpoints, відповідями на всі 50 контрольних запитань та висновком.
+- `screenshots/` — скріншоти документації `Swagger UI` (`swagger_ui.png`), виконання REST endpoints і асинхронного пакетного запиту (`endpoints_execution.png`), а також результатів запуску `pytest -v` із покриттям коду (`pytest_output.png`).
