@@ -1,0 +1,597 @@
+{
+  "cpu_count": 16,
+  "main_results": [
+    {
+      "dataset": 10000,
+      "method": "Sequential",
+      "workers": "1",
+      "run1": 0.018454,
+      "run2": 0.017303,
+      "run3": 0.016842,
+      "run4": 0.020327,
+      "run5": 0.017058,
+      "mean_s": 0.017997,
+      "median_s": 0.017303,
+      "peak_memory_mb": 0.957,
+      "speedup": 1.0
+    },
+    {
+      "dataset": 10000,
+      "method": "Threads",
+      "workers": "4",
+      "run1": 0.041577,
+      "run2": 0.036256,
+      "run3": 0.03645,
+      "run4": 0.037163,
+      "run5": 0.050162,
+      "mean_s": 0.040322,
+      "median_s": 0.037163,
+      "peak_memory_mb": 3.229,
+      "speedup": 0.45
+    },
+    {
+      "dataset": 10000,
+      "method": "Processes",
+      "workers": "4",
+      "run1": 0.03003,
+      "run2": 0.034195,
+      "run3": 0.026229,
+      "run4": 0.023838,
+      "run5": 0.030607,
+      "mean_s": 0.02898,
+      "median_s": 0.03003,
+      "peak_memory_mb": 8.002,
+      "speedup": 0.62
+    },
+    {
+      "dataset": 10000,
+      "method": "NumPy",
+      "workers": "—",
+      "run1": 0.004781,
+      "run2": 0.00579,
+      "run3": 0.004601,
+      "run4": 0.003078,
+      "run5": 0.004779,
+      "mean_s": 0.004606,
+      "median_s": 0.004779,
+      "peak_memory_mb": 1.607,
+      "speedup": 3.91
+    },
+    {
+      "dataset": 10000,
+      "method": "NumPy (native)",
+      "workers": "—",
+      "run1": 0.004431,
+      "run2": 0.002537,
+      "run3": 0.003391,
+      "run4": 0.003049,
+      "run5": 0.002498,
+      "mean_s": 0.003181,
+      "median_s": 0.003049,
+      "peak_memory_mb": 1.455,
+      "speedup": 5.66
+    },
+    {
+      "dataset": 100000,
+      "method": "Sequential",
+      "workers": "1",
+      "run1": 0.161284,
+      "run2": 0.173886,
+      "run3": 0.177498,
+      "run4": 0.18394,
+      "run5": 0.169897,
+      "mean_s": 0.173301,
+      "median_s": 0.173886,
+      "peak_memory_mb": 1.141,
+      "speedup": 1.0
+    },
+    {
+      "dataset": 100000,
+      "method": "Threads",
+      "workers": "4",
+      "run1": 0.218542,
+      "run2": 0.226687,
+      "run3": 0.227983,
+      "run4": 0.209451,
+      "run5": 0.218362,
+      "mean_s": 0.220205,
+      "median_s": 0.218542,
+      "peak_memory_mb": 6.327,
+      "speedup": 0.79
+    },
+    {
+      "dataset": 100000,
+      "method": "Processes",
+      "workers": "4",
+      "run1": 0.060886,
+      "run2": 0.110107,
+      "run3": 0.115502,
+      "run4": 0.11526,
+      "run5": 0.11513,
+      "mean_s": 0.103377,
+      "median_s": 0.11513,
+      "peak_memory_mb": 9.804,
+      "speedup": 1.68
+    },
+    {
+      "dataset": 100000,
+      "method": "NumPy",
+      "workers": "—",
+      "run1": 0.038798,
+      "run2": 0.041778,
+      "run3": 0.041169,
+      "run4": 0.045976,
+      "run5": 0.046214,
+      "mean_s": 0.042787,
+      "median_s": 0.041778,
+      "peak_memory_mb": 5.067,
+      "speedup": 4.05
+    },
+    {
+      "dataset": 100000,
+      "method": "NumPy (native)",
+      "workers": "—",
+      "run1": 0.024932,
+      "run2": 0.028644,
+      "run3": 0.028805,
+      "run4": 0.042693,
+      "run5": 0.041943,
+      "mean_s": 0.033403,
+      "median_s": 0.028805,
+      "peak_memory_mb": 3.541,
+      "speedup": 5.19
+    },
+    {
+      "dataset": 1000000,
+      "method": "Sequential",
+      "workers": "1",
+      "run1": 3.770461,
+      "run2": 3.965959,
+      "run3": 3.634617,
+      "run4": 3.74275,
+      "run5": 3.972025,
+      "mean_s": 3.817162,
+      "median_s": 3.770461,
+      "peak_memory_mb": 1.141,
+      "speedup": 1.0
+    },
+    {
+      "dataset": 1000000,
+      "method": "Threads",
+      "workers": "4",
+      "run1": 2.056891,
+      "run2": 3.04893,
+      "run3": 4.962149,
+      "run4": 5.194031,
+      "run5": 5.615918,
+      "mean_s": 4.175584,
+      "median_s": 4.962149,
+      "peak_memory_mb": 20.09,
+      "speedup": 0.91
+    },
+    {
+      "dataset": 1000000,
+      "method": "Processes",
+      "workers": "4",
+      "run1": 0.552253,
+      "run2": 0.517684,
+      "run3": 1.19072,
+      "run4": 1.238537,
+      "run5": 1.253152,
+      "mean_s": 0.950469,
+      "median_s": 1.19072,
+      "peak_memory_mb": 25.468,
+      "speedup": 4.02
+    },
+    {
+      "dataset": 1000000,
+      "method": "NumPy",
+      "workers": "—",
+      "run1": 0.716655,
+      "run2": 0.730753,
+      "run3": 0.743929,
+      "run4": 0.763819,
+      "run5": 0.849252,
+      "mean_s": 0.760882,
+      "median_s": 0.743929,
+      "peak_memory_mb": 46.161,
+      "speedup": 5.02
+    },
+    {
+      "dataset": 1000000,
+      "method": "NumPy (native)",
+      "workers": "—",
+      "run1": 0.585076,
+      "run2": 0.531577,
+      "run3": 0.628964,
+      "run4": 0.6099,
+      "run5": 0.490007,
+      "mean_s": 0.569105,
+      "median_s": 0.585076,
+      "peak_memory_mb": 30.902,
+      "speedup": 6.71
+    }
+  ],
+  "workers_scaling": [
+    {
+      "dataset": 1000000,
+      "workers": 1,
+      "threadpool_s": 4.333687,
+      "threadpool_speedup": 0.88,
+      "processpool_s": 3.718013,
+      "processpool_speedup": 1.03
+    },
+    {
+      "dataset": 1000000,
+      "workers": 2,
+      "threadpool_s": 4.6288,
+      "threadpool_speedup": 0.82,
+      "processpool_s": 1.327723,
+      "processpool_speedup": 2.87
+    },
+    {
+      "dataset": 1000000,
+      "workers": 4,
+      "threadpool_s": 4.602796,
+      "threadpool_speedup": 0.83,
+      "processpool_s": 0.763238,
+      "processpool_speedup": 5.0
+    },
+    {
+      "dataset": 1000000,
+      "workers": 8,
+      "threadpool_s": 4.633197,
+      "threadpool_speedup": 0.82,
+      "processpool_s": 0.659852,
+      "processpool_speedup": 5.78
+    }
+  ],
+  "io_results": [
+    {
+      "method": "Sequential I/O",
+      "workers": 1,
+      "files": 32,
+      "records": 160000,
+      "mean_s": 0.779158,
+      "speedup": 1.0
+    },
+    {
+      "method": "ThreadPoolExecutor (w=2)",
+      "workers": 2,
+      "files": 32,
+      "records": 160000,
+      "mean_s": 0.243953,
+      "speedup": 3.19
+    },
+    {
+      "method": "ThreadPoolExecutor (w=4)",
+      "workers": 4,
+      "files": 32,
+      "records": 160000,
+      "mean_s": 0.187171,
+      "speedup": 4.16
+    },
+    {
+      "method": "ThreadPoolExecutor (w=8)",
+      "workers": 8,
+      "files": 32,
+      "records": 160000,
+      "mean_s": 0.179253,
+      "speedup": 4.35
+    },
+    {
+      "method": "ThreadPoolExecutor (w=16)",
+      "workers": 16,
+      "files": 32,
+      "records": 160000,
+      "mean_s": 0.186956,
+      "speedup": 4.17
+    }
+  ],
+  "cache_results": {
+    "cold_student_mean_s": 0.07940249999810475,
+    "warm_student_mean_s": 7.479997730115428e-07,
+    "student_cache_speedup": 106153.10707705181,
+    "cold_subject_s": 0.09330380000028526,
+    "warm_subject_s": 6.310000026132911e-07,
+    "subject_cache_speedup": 147866.5604023247,
+    "recalc_after_invalidation_s": 0.08071960000233958,
+    "student_0_avg_before": 82.5273,
+    "student_0_avg_after_add_100": 82.6105,
+    "student_0_avg_after_update_60": 82.42,
+    "cache_info_before_invalidation": {
+      "version": 1,
+      "student_cache": {
+        "hits": 501,
+        "misses": 5,
+        "maxsize": 256,
+        "currsize": 5
+      },
+      "subject_cache": {
+        "hits": 200,
+        "misses": 1,
+        "maxsize": 256,
+        "currsize": 1
+      }
+    },
+    "cache_info_after_invalidation": {
+      "version": 3,
+      "student_cache": {
+        "hits": 501,
+        "misses": 7,
+        "maxsize": 256,
+        "currsize": 7
+      },
+      "subject_cache": {
+        "hits": 200,
+        "misses": 1,
+        "maxsize": 256,
+        "currsize": 1
+      }
+    }
+  },
+  "memory_comparison": {
+    "count": 1000000,
+    "python_current_mb": 76.0067138671875,
+    "python_peak_mb": 76.00680541992188,
+    "numpy_current_mb": 19.0738525390625,
+    "numpy_peak_mb": 22.888641357421875,
+    "memory_reduction_ratio": 3.9848642906056204
+  },
+  "synchronization_results": {
+    "expected": 16000,
+    "unsafe_result": 2092,
+    "lost_updates": 13908,
+    "unsafe_time_s": 0.13281450000067707,
+    "safe_lock_result": 16000,
+    "safe_lock_time_s": 0.3729475000000093,
+    "batched_lock_result": 16000,
+    "batched_lock_time_s": 0.0041739000007510185
+  },
+  "cprofile_baseline": {
+    "wall_time_s": 13.611288,
+    "bottleneck": {
+      "file": "analytics.py",
+      "lineno": 321,
+      "function": "compute_quality_index_python",
+      "primitive_calls": 1,
+      "ncalls": 1,
+      "tottime": 6.4019132,
+      "percall_tottime": 6.4019132,
+      "cumtime": 11.969072800000001,
+      "percall_cumtime": 11.969072800000001,
+      "tottime_share_pct": 47.06768223760766,
+      "cumtime_share_pct": 87.99814955772798
+    },
+    "top_by_tottime": [
+      {
+        "file": "analytics.py",
+        "lineno": 321,
+        "function": "compute_quality_index_python",
+        "primitive_calls": 1,
+        "ncalls": 1,
+        "tottime": 6.4019132,
+        "percall_tottime": 6.4019132,
+        "cumtime": 11.969072800000001,
+        "percall_cumtime": 11.969072800000001,
+        "tottime_share_pct": 47.06768223760766,
+        "cumtime_share_pct": 87.99814955772798
+      },
+      {
+        "file": "~",
+        "lineno": 0,
+        "function": "<built-in method math.sin>",
+        "primitive_calls": 5000000,
+        "ncalls": 5000000,
+        "tottime": 1.5616508,
+        "percall_tottime": 3.1233016e-07,
+        "cumtime": 1.5616508,
+        "percall_cumtime": 3.1233016e-07,
+        "tottime_share_pct": 11.481455828002446,
+        "cumtime_share_pct": 11.481455828002446
+      },
+      {
+        "file": "~",
+        "lineno": 0,
+        "function": "<built-in method math.cos>",
+        "primitive_calls": 5000000,
+        "ncalls": 5000000,
+        "tottime": 1.456183,
+        "percall_tottime": 2.912366e-07,
+        "cumtime": 1.456183,
+        "percall_cumtime": 2.912366e-07,
+        "tottime_share_pct": 10.706043112831681,
+        "cumtime_share_pct": 10.706043112831681
+      },
+      {
+        "file": "~",
+        "lineno": 0,
+        "function": "<built-in method math.sqrt>",
+        "primitive_calls": 5000001,
+        "ncalls": 5000001,
+        "tottime": 1.3978095000000001,
+        "percall_tottime": 2.7956184408763124e-07,
+        "cumtime": 1.3978095000000001,
+        "percall_cumtime": 2.7956184408763124e-07,
+        "tottime_share_pct": 10.276873696867563,
+        "cumtime_share_pct": 10.276873696867563
+      },
+      {
+        "file": "analytics.py",
+        "lineno": 340,
+        "function": "aggregate_entities_python",
+        "primitive_calls": 2,
+        "ncalls": 2,
+        "tottime": 1.3761695,
+        "percall_tottime": 0.68808475,
+        "cumtime": 1.3761695,
+        "percall_cumtime": 0.68808475,
+        "tottime_share_pct": 10.117773657269739,
+        "cumtime_share_pct": 10.117773657269739
+      },
+      {
+        "file": "~",
+        "lineno": 0,
+        "function": "<built-in method builtins.abs>",
+        "primitive_calls": 5000000,
+        "ncalls": 5000000,
+        "tottime": 1.1515189000000001,
+        "percall_tottime": 2.3030378000000002e-07,
+        "cumtime": 1.1515189000000001,
+        "percall_cumtime": 2.3030378000000002e-07,
+        "tottime_share_pct": 8.466113797950198,
+        "cumtime_share_pct": 8.466113797950198
+      },
+      {
+        "file": "analytics.py",
+        "lineno": 257,
+        "function": "statistics_python",
+        "primitive_calls": 1,
+        "ncalls": 1,
+        "tottime": 0.2109956,
+        "percall_tottime": 0.2109956,
+        "cumtime": 0.21100170000000001,
+        "percall_cumtime": 0.21100170000000001,
+        "tottime_share_pct": 1.551266557992909,
+        "cumtime_share_pct": 1.5513114059707995
+      },
+      {
+        "file": "analytics.py",
+        "lineno": 381,
+        "function": "build_ranking_and_threshold_python",
+        "primitive_calls": 1,
+        "ncalls": 1,
+        "tottime": 0.0353063,
+        "percall_tottime": 0.0353063,
+        "cumtime": 0.0429666,
+        "percall_cumtime": 0.0429666,
+        "tottime_share_pct": 0.25957641996546393,
+        "cumtime_share_pct": 0.3158959224299375
+      }
+    ],
+    "formatted_stats": "         20005029 function calls in 13.602 seconds\n\n   Ordered by: cumulative time\n   List reduced from 16 to 10 due to restriction <10>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.002    0.002   13.601   13.601 analytics.py:423(analyze_grades_python)\n        1    6.402    6.402   11.969   11.969 analytics.py:321(compute_quality_index_python)\n  5000000    1.562    0.000    1.562    0.000 {built-in method math.sin}\n  5000000    1.456    0.000    1.456    0.000 {built-in method math.cos}\n  5000001    1.398    0.000    1.398    0.000 {built-in method math.sqrt}\n        2    1.376    0.688    1.376    0.688 analytics.py:340(aggregate_entities_python)\n  5000000    1.152    0.000    1.152    0.000 {built-in method builtins.abs}\n        1    0.211    0.211    0.211    0.211 analytics.py:257(statistics_python)\n        1    0.035    0.035    0.043    0.043 analytics.py:381(build_ranking_and_threshold_python)\n        1    0.005    0.005    0.008    0.008 {method 'sort' of 'list' objects}\n\n\n"
+  },
+  "cprofile_numpy": {
+    "wall_time_s": 0.770508,
+    "bottleneck": {
+      "file": "analytics.py",
+      "lineno": 485,
+      "function": "analyze_grades_numpy",
+      "primitive_calls": 1,
+      "ncalls": 1,
+      "tottime": 0.5025163,
+      "percall_tottime": 0.5025163,
+      "cumtime": 0.7667357,
+      "percall_cumtime": 0.7667357,
+      "tottime_share_pct": 65.5327798677311,
+      "cumtime_share_pct": 99.98943684977125
+    },
+    "top_by_tottime": [
+      {
+        "file": "analytics.py",
+        "lineno": 485,
+        "function": "analyze_grades_numpy",
+        "primitive_calls": 1,
+        "ncalls": 1,
+        "tottime": 0.5025163,
+        "percall_tottime": 0.5025163,
+        "cumtime": 0.7667357,
+        "percall_cumtime": 0.7667357,
+        "tottime_share_pct": 65.5327798677311,
+        "cumtime_share_pct": 99.98943684977125
+      },
+      {
+        "file": "~",
+        "lineno": 0,
+        "function": "<built-in method numpy.asarray>",
+        "primitive_calls": 3,
+        "ncalls": 3,
+        "tottime": 0.21209750000000002,
+        "percall_tottime": 0.07069916666666667,
+        "cumtime": 0.21209750000000002,
+        "percall_cumtime": 0.07069916666666667,
+        "tottime_share_pct": 27.65947846467089,
+        "cumtime_share_pct": 27.65947846467089
+      },
+      {
+        "file": "~",
+        "lineno": 0,
+        "function": "<method 'at' of 'numpy.ufunc' objects>",
+        "primitive_calls": 4,
+        "ncalls": 4,
+        "tottime": 0.0314849,
+        "percall_tottime": 0.007871225,
+        "cumtime": 0.0314849,
+        "percall_cumtime": 0.007871225,
+        "tottime_share_pct": 4.105922575760283,
+        "cumtime_share_pct": 4.105922575760283
+      },
+      {
+        "file": "~",
+        "lineno": 0,
+        "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+        "primitive_calls": 6,
+        "ncalls": 6,
+        "tottime": 0.0115492,
+        "percall_tottime": 0.0019248666666666669,
+        "cumtime": 0.0115492,
+        "percall_cumtime": 0.0019248666666666669,
+        "tottime_share_pct": 1.5061226496501705,
+        "cumtime_share_pct": 1.5061226496501705
+      },
+      {
+        "file": "_methods.py",
+        "lineno": 148,
+        "function": "_var",
+        "primitive_calls": 1,
+        "ncalls": 1,
+        "tottime": 0.006466700000000001,
+        "percall_tottime": 0.006466700000000001,
+        "cumtime": 0.0107693,
+        "percall_cumtime": 0.0107693,
+        "tottime_share_pct": 0.8433175751128006,
+        "cumtime_share_pct": 1.4044164661515586
+      },
+      {
+        "file": "~",
+        "lineno": 0,
+        "function": "<method 'var' of 'numpy.ndarray' objects>",
+        "primitive_calls": 1,
+        "ncalls": 1,
+        "tottime": 0.0012462,
+        "percall_tottime": 0.0012462,
+        "cumtime": 0.0120155,
+        "percall_cumtime": 0.0120155,
+        "tottime_share_pct": 0.16251602240796267,
+        "cumtime_share_pct": 1.5669324885595213
+      },
+      {
+        "file": "~",
+        "lineno": 0,
+        "function": "<method 'tolist' of 'numpy.ndarray' objects>",
+        "primitive_calls": 4,
+        "ncalls": 4,
+        "tottime": 0.0009359,
+        "percall_tottime": 0.000233975,
+        "cumtime": 0.0009359,
+        "percall_cumtime": 0.000233975,
+        "tottime_share_pct": 0.12205002838357587,
+        "cumtime_share_pct": 0.12205002838357587
+      },
+      {
+        "file": "_methods.py",
+        "lineno": 73,
+        "function": "_count_reduce_items",
+        "primitive_calls": 3,
+        "ncalls": 3,
+        "tottime": 8.26e-05,
+        "percall_tottime": 2.7533333333333333e-05,
+        "cumtime": 8.93e-05,
+        "percall_cumtime": 2.9766666666666667e-05,
+        "tottime_share_pct": 0.01077180504806429,
+        "cumtime_share_pct": 0.011645547104021077
+      }
+    ],
+    "formatted_stats": "         110 function calls in 0.767 seconds\n\n   Ordered by: cumulative time\n   List reduced from 43 to 10 due to restriction <10>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.503    0.503    0.767    0.767 analytics.py:485(analyze_grades_numpy)\n        1    0.000    0.000    0.212    0.212 analytics.py:154(to_numpy)\n        3    0.212    0.071    0.212    0.071 {built-in method numpy.asarray}\n        4    0.031    0.008    0.031    0.008 {method 'at' of 'numpy.ufunc' objects}\n        1    0.001    0.001    0.012    0.012 {method 'var' of 'numpy.ndarray' objects}\n        6    0.012    0.002    0.012    0.002 {method 'reduce' of 'numpy.ufunc' objects}\n        1    0.006    0.006    0.011    0.011 _methods.py:148(_var)\n        2    0.000    0.000    0.005    0.002 {method 'mean' of 'numpy.ndarray' objects}\n        2    0.000    0.000    0.005    0.002 _methods.py:115(_mean)\n        1    0.000    0.000    0.001    0.001 {method 'max' of 'numpy.ndarray' objects}\n\n\n"
+  }
+}

@@ -1,0 +1,6 @@
+method,workers,files,records,mean_s,speedup
+Sequential I/O,1,32,160000,0.779158,1.0
+ThreadPoolExecutor (w=2),2,32,160000,0.243953,3.19
+ThreadPoolExecutor (w=4),4,32,160000,0.187171,4.16
+ThreadPoolExecutor (w=8),8,32,160000,0.179253,4.35
+ThreadPoolExecutor (w=16),16,32,160000,0.186956,4.17
