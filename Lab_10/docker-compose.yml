@@ -1,0 +1,27 @@
+services:
+  grade-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: grade-service:1.0.0
+    container_name: grade-service
+    ports:
+      - "8000:8000"
+    environment:
+      APP_NAME: "Student Grading System"
+      ENVIRONMENT: "production"
+      DATABASE_URL: "sqlite:////app/data/grades.db"
+      LOG_LEVEL: "INFO"
+      PASSING_THRESHOLD: "60.0"
+    volumes:
+      - grade_data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+
+volumes:
+  grade_data:
